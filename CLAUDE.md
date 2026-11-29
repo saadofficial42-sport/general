@@ -51,7 +51,7 @@ TODO — confirm/adjust. Defaults until specified otherwise:
 - Never reuse photos from other agencies' ads (they are content sources only).
 - **Think before building every ad** (user, 2026-11-13: "Be very intelligent in creating ads"). Checklist:
   1. Copy: only facts the user gave; no "visa", no guarantees, no costs/shares/rates, no employer names,
-     no invented documents or requirements; when the user's facts conflict with a reference ad, use the
+     no invented documents or requirements (exception: user may ask to show a client, e.g. RECAFCO 2026-11-29 as "ہمارے کلائنٹ کے لیے بھرتی"); when the user's facts conflict with a reference ad, use the
      user's facts and point out the difference.
   2. Hierarchy: country + job titles + salary readable in 2 seconds on a phone; then benefits, processing
      time, documents; contacts always complete (all 6 numbers + email).
