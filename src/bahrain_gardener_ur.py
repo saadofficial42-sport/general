@@ -29,7 +29,7 @@ def build():
  {T('پروفیشنل', 70, '#fff', 'font-weight:700;margin-top:14px', 1.8)}
  {T('گارڈنر / مالی', 70, LIME, 'font-weight:700;margin-top:4px', 1.8)}
  <div style='font:400 26px Anton;color:#fff;letter-spacing:3px;direction:ltr;text-align:right;margin-top:6px;white-space:nowrap'>GARDENER · BAHRAIN</div>
- {T('تجربہ کار اور ہنرمند گارڈنرز کی ضرورت ہے', 22, '#DCEFD9', 'font-weight:700;margin-top:10px', 1.7)}</div>
+ <div style='display:inline-flex;align-items:center;gap:10px;margin-top:12px;background:{LIME};border-radius:12px;padding:0 16px'>{icon('plane', 26, INK, 2.3)}{T('ٹکٹ اور پروٹیکٹر شامل', 26, INK, 'font-weight:700', 1.7)}</div></div>
 
 <div class='abs' style='top:612px;left:30px;right:30px;display:flex;gap:16px'>{tiles}</div>
 

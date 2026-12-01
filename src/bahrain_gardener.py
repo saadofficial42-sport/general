@@ -41,7 +41,7 @@ def build():
  <div style='display:inline-block;background:{RED};color:#fff;font:800 19px Archivo;letter-spacing:4px;padding:7px 16px;border-radius:6px'>WE ARE HIRING</div>
  <div style='font:400 88px Anton;color:#fff;line-height:.95;letter-spacing:1px;margin-top:14px'>PROFESSIONAL<br><span style='color:{LIME}'>GARDENER</span></div>
  <div style='font:400 52px Anton;color:#fff;letter-spacing:8px;margin-top:10px'>BAHRAIN</div>
- <div style='font:700 21px Archivo;color:#DCEFD9;margin-top:12px;line-height:1.4'>Skilled &amp; experienced gardeners<br>for employment in Bahrain</div></div>
+ <div style='display:inline-flex;align-items:center;gap:10px;margin-top:16px;background:{LIME};border-radius:12px;padding:8px 16px'>{icon('plane', 26, INK, 2.3)}<span style='font:800 22px Archivo;color:{INK}'>Ticket &amp; Protector Included</span></div></div>
 <div class='abs' style='top:420px;right:30px;width:130px;height:160px;border-radius:65px 65px 14px 14px;overflow:hidden;border:5px solid #fff;box-shadow:0 12px 24px #0006'><img src='{P("bh_wtc_ref.jpg")}' style='width:100%;height:100%;object-fit:cover;object-position:center 30%'></div>
 
 <div class='abs' style='top:612px;left:30px;right:30px;display:flex;gap:16px'>{tiles}</div>
