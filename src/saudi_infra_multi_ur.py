@@ -1,5 +1,5 @@
 """Saudi Arabia — infrastructure project, 31 positions, Urdu (2026-12-17). Converted from another agency's newspaper ad
-(content only). Employer not named (well-known Saudi infrastructure & technology company). Duplicate rows merged
+(content only). Employer named at user request (2026-12-17): NESMA Infrastructure & Technology (name only, no logo). Duplicate rows merged
 (civil supervisor, civil foreman, coating supervisor appear twice). Facts: duty 8 hours; contract 2 years;
 accommodation, medical, transport by company; other benefits per local labour law; bring complete documents.
 Dropped: instant visa / instant departure, "no agent/sub-agent in Pakistan", employer name/logo; interview dates
@@ -46,10 +46,11 @@ def build():
 <svg class='abs' style='top:300px;left:0' width='{W}' height='60'><path d='M0 0 H{W} V20 L{W // 2} 60 L0 20Z' fill='{NV2}'/></svg>
 <div class='abs' style='top:22px;right:30px;background:#fff;border-radius:14px;padding:2px 12px'>{logo_img('logo-horizontal-light', 'width:240px;height:62px;object-position:right')}</div>
 <div class='abs' style='top:24px;left:30px;filter:drop-shadow(0 6px 10px #0008)'>{flag('saudi', 116, True, 'sainf')}</div>
-<div class='abs' style='top:100px;left:0;width:{W}px;text-align:center'>
+<div class='abs' style='top:92px;left:0;width:{W}px;text-align:center'>
  <div style='display:inline-block;background:linear-gradient(90deg,{OR},{OR2});padding:0 30px;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)'>{T('فوری ضرورت برائے سعودی عرب', 32, '#fff', 'font-weight:700', 1.7)}</div>
- {T('انفراسٹرکچر پراجیکٹ کے لیے بھرتی', 62, '#fff', 'font-weight:700;margin-top:4px', 1.75)}
- {T(f"سعودی عرب کی معروف کمپنی · {N(31)} مختلف شعبے · ہنرمند اور پروفیشنل افراد", 23, '#BFD3EA', 'font-weight:700;margin-top:10px', 1.7)}</div>
+ {T('انفراسٹرکچر پراجیکٹ کے لیے بھرتی', 54, '#fff', 'font-weight:700;margin-top:0', 1.7)}
+ <div style='display:inline-flex;align-items:center;gap:14px;margin-top:14px;background:#fff;border-radius:14px;padding:6px 20px;border:3px solid {OR}'>{T('سعودی عرب کی معروف کمپنی', 22, OR, 'font-weight:700;margin-top:-8px', 1.8)}<span style='font:900 30px Archivo;color:{NV};direction:ltr;letter-spacing:.5px'>NESMA Infrastructure &amp; Technology</span></div>
+ {T(f"{N(31)} مختلف شعبے · ہنرمند اور پروفیشنل افراد", 22, '#BFD3EA', 'font-weight:700;margin-top:6px', 1.6)}</div>
 <div class='abs' style='top:364px;left:30px;right:30px;display:flex;gap:12px'>{ph('rslinks_construction_engineer.png', 'center 25%')}{ph('tr_welder.png', 'center 30%')}{ph('elec_panel_main.jpg', 'center 30%')}{ph('rs_tile_mason.png', 'center')}</div>
 <div class='abs' style='top:534px;right:30px;width:500px'>{board(*GROUPS[0])}{board(*GROUPS[1])}</div>
 <div class='abs' style='top:534px;left:30px;width:500px'>{board(*GROUPS[2])}{board(*GROUPS[3])}</div>
