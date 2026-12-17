@@ -3,7 +3,7 @@
 (civil supervisor, civil foreman, coating supervisor appear twice). Facts: duty 8 hours; contract 2 years;
 accommodation, medical, transport by company; other benefits per local labour law; bring complete documents.
 Dropped: instant visa / instant departure, "no agent/sub-agent in Pakistan", employer name/logo; interview dates
-(19–21 Dec 2026, with delegation) left off pending user OK.
+19–21 Dec 2026 (with delegation) added at user request.
 Design: "blueprint board" — tall 1080x1620; navy header with orange urgency ribbon, blueprint-grid page, 4 photo strip,
 two columns of four category boards (white rows, orange salary chips), navy facts bar, orange/navy footer."""
 from pathlib import Path
@@ -55,7 +55,7 @@ def build():
 <div class='abs' style='top:534px;right:30px;width:500px'>{board(*GROUPS[0])}{board(*GROUPS[1])}</div>
 <div class='abs' style='top:534px;left:30px;width:500px'>{board(*GROUPS[2])}{board(*GROUPS[3])}</div>
 <div class='abs' style='top:1446px;left:30px;right:30px;height:84px;border-radius:16px;background:{NV};display:flex;align-items:center;justify-content:space-around;padding:0 10px'>{fct}</div>
-<div class='abs' style='top:1536px;left:0;width:{W}px;text-align:center'>{T("تمام تنخواہیں سعودی ریال ماہانہ · اپنی مکمل دستاویزات کے ساتھ رابطہ کریں", 21, INK, 'font-weight:700', 1.7)}</div>
+<div class='abs' style='top:1534px;left:30px;right:30px;height:50px;border-radius:12px;background:linear-gradient(90deg,{OR},{OR2});display:flex;align-items:center;justify-content:center;gap:12px'>{icon('calendar', 26, '#fff', 2.3)}{T(f"ٹیسٹ / انٹرویو: {N(19)}، {N(20)} اور {N(21)} دسمبر {N(2026)} · ڈیلیگیشن کی موجودگی میں", 23, '#fff', 'font-weight:700;white-space:nowrap;margin-top:-6px', 1.6)}</div>
 <div class='abs' style='top:1590px;left:0;width:{W}px;height:170px;background:linear-gradient(100deg,{NV2},{NV})'></div>
 <div class='abs' style='top:1590px;left:0;width:{W}px;height:6px;background:{OR}'></div>
 <div class='abs' style='top:1608px;left:30px;right:30px;display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:8px 0;direction:ltr'>{nums}</div>
