@@ -1,8 +1,9 @@
 """Saudi Arabia — Mali cum Garden Cleaner, Urdu (2026-12-18). Converted from Gilgit Baltistan OEP's ad (content only;
 photos cropped from it at user request). Facts: well-known company; mali cum garden cleaner; salary 500 + 200 SAR;
 duty 8 hours + overtime; accommodation, medical, transport by company; education middle / matric; age 21–45; work:
-cleaning gardens & parks of the Diplomatic Enclave and looking after the nursery area; landscape-worker NewTech
-(trade test) required. Dropped: other agency's name and numbers. All six RS Links numbers.
+cleaning gardens & parks of the Diplomatic Enclave and looking after the nursery area; landscape-worker NAVTCC
+(trade test) required (user corrected 'NewTech' to NAVTCC). Ticket & protector included; medical and NAVTCC
+arranged by candidate. Dropped: other agency's name and numbers. All six RS Links numbers.
 Design: "fresh lawn" — light mint-to-white page with soft leaf shapes, Riyadh skyline strip, big worker photo in a
 rounded leaf-shaped frame, deep green Nastaliq title on a sun-yellow brush, red salary ribbon, six round icon tiles,
 work-description card, green footer."""
@@ -52,8 +53,8 @@ def build():
 <div class='abs' style='top:902px;left:30px;right:30px;border-radius:20px;background:#fff;border-right:10px solid {GRN};box-shadow:0 10px 22px #0E7A3E22;padding:14px 26px'>
  <div style='display:flex;align-items:center;gap:12px'>{icon('check', 30, GRN, 2.6)}{T('کام کی نوعیت', 28, GRN, 'font-weight:700', 1.8)}</div>
  {T('ڈپلومیٹک انکلیو کے گارڈنز اور پارکوں کی صفائی اور نرسری ایریا کی دیکھ بھال', 26, INK, 'font-weight:700;margin-top:10px', 1.9)}</div>
-<div class='abs' style='top:1066px;left:30px;right:30px;height:62px;border-radius:16px;background:linear-gradient(90deg,{GRN2},{GRN});display:flex;align-items:center;justify-content:center;gap:12px'>{icon('idcard', 30, YEL, 2.3)}{T('لینڈ اسکیپ ورکر کا نیوٹیک (ٹریڈ ٹیسٹ) لازمی', 27, '#fff', 'font-weight:700;margin-top:-6px', 1.7)}</div>
-<div class='abs' style='top:1128px;left:0;width:1080px;text-align:center'>{T(f"ابھی رابطہ کریں! اپنی {N('CV')} واٹس ایپ کریں", 28, RED, 'font-weight:700', 1.75)}</div>
+<div class='abs' style='top:1066px;left:30px;right:30px;height:62px;border-radius:16px;background:linear-gradient(90deg,{GRN2},{GRN});display:flex;align-items:center;justify-content:center;gap:12px'>{icon('idcard', 30, YEL, 2.3)}{T(f"لینڈ اسکیپ ورکر کا {N('NAVTCC')} (ٹریڈ ٹیسٹ) لازمی", 27, '#fff', 'font-weight:700;margin-top:-6px', 1.7)}</div>
+<div class='abs' style='top:1134px;left:30px;right:30px;height:50px;border-radius:14px;background:{YEL};display:flex;align-items:center;justify-content:center;gap:10px'>{icon('plane', 26, INK, 2.3)}{T(f"ٹکٹ اور پروٹیکٹر شامل · میڈیکل اور {N('NAVTCC')} امیدوار خود کروائے گا", 24, INK, 'font-weight:700;white-space:nowrap;margin-top:-6px', 1.6)}</div>
 
 <div class='abs' style='top:1196px;left:0;width:1080px;height:154px;background:linear-gradient(100deg,{GRN2},{GRN})'></div>
 <div class='abs' style='top:1190px;left:0;width:1080px;height:6px;background:{YEL}'></div>
