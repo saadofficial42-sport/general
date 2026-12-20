@@ -44,3 +44,4 @@ tr_resort_ref, tr_houseman_ref, tr_barista_ref, tr_grounds_ref, tr_cook_ref (.jp
 client_recafco_logo.jpg — client (RECAFCO, Kuwait) letterhead logo sent by user 2026-11-29 to show on their Kuwait ad
 bh_gardener_ref.jpg, bh_garden_ref.jpg, bh_wtc_ref.jpg — cropped (2x) from the Bahrain professional gardener reference ad the user asked to convert, 2026-12-01
 sa_landscape_worker_ref.jpg, sa_riyadh_ref.jpg — cropped (2x) from the Saudi mali-cum-garden-cleaner reference ad (Gilgit Baltistan OEP) the user asked to convert, 2026-12-18
+uz_welder_mason_ref.jpg, uz_construction_site_ref.jpg, uz_samarkand_strip_ref.jpg — cropped from the Uzbekistan construction reference ad (partner Mahinder) the user asked to convert, 2026-12-20
