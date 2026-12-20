@@ -65,6 +65,8 @@ TODO — confirm/adjust. Defaults until specified otherwise:
   2. *Staff brief*: job details, requirements, rate and candidate payment schedule only — no partners,
      expenses, shares or profit.
   Briefs are internal: give them in chat only, never on the ad.
+- **No RS Links name or logo on ads until further notice** (user, 2026-12-20). Do not use `logo_img(...)`,
+  "RS Links", "RS Links Consultants" or our badge on any new ad. Keep the phone numbers and email.
 - **Never write the word "visa" on any ad** (user, 2026-11-13). Describe the package without it
   (e.g. "Work Permit + Embassy Appointment included", "Ticket + Protector included").
   Exception the user asked for (2026-11-13): on done-basis demands, "DONE BASIS – Pay After Visa" is allowed.
