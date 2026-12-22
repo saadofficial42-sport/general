@@ -54,7 +54,7 @@ TODO — confirm/adjust. Defaults until specified otherwise:
      no invented documents or requirements (exception: user may ask to show a client, e.g. RECAFCO 2026-11-29 as "ہمارے کلائنٹ کے لیے بھرتی", NESMA 2026-12-17); when the user's facts conflict with a reference ad, use the
      user's facts and point out the difference.
   2. Hierarchy: country + job titles + salary readable in 2 seconds on a phone; then benefits, processing
-     time, documents; contacts always complete (all 6 numbers + email).
+     time, documents; contacts always complete (all 5 numbers; no email).
   3. Photos: real people doing the exact job, sharp, matching the audience (men-only where the user asks).
   4. Design: different from the last ads in the design log; no overlapping or wrapped text; check the
      render at phone size before sending.
@@ -66,7 +66,7 @@ TODO — confirm/adjust. Defaults until specified otherwise:
      expenses, shares or profit.
   Briefs are internal: give them in chat only, never on the ad.
 - **No RS Links name or logo on ads until further notice** (user, 2026-12-20). Do not use `logo_img(...)`,
-  "RS Links", "RS Links Consultants" or our badge on any new ad. Keep the phone numbers and email.
+  "RS Links", "RS Links Consultants" or our badge on any new ad. Keep the phone numbers (no email from 2026-12-22).
 - **Never write the word "visa" on any ad** (user, 2026-11-13). Describe the package without it
   (e.g. "Work Permit + Embassy Appointment included", "Ticket + Protector included").
   Exception the user asked for (2026-11-13): on done-basis demands, "DONE BASIS – Pay After Visa" is allowed.
@@ -78,6 +78,6 @@ TODO — confirm/adjust. Defaults until specified otherwise:
 ## Contact details on every ad (RS Links)
 
 - WhatsApp / phone numbers, in this order: **+92 317 0363690**, **+92 371 9051589**, **+92 341 5087051**,
-  **+92 311 9435591**, **+92 313 9873964**, **+92 348 5158069** (the third added 2026-10-15, the fourth 2026-10-20,
-  the fifth and sixth 2026-11-16, for all future ads). Use `common.PHONES`.
-- Email: hr@rslinksconsultants.com
+  **+92 311 9435591**, **+92 313 9873964** (the third added 2026-10-15, the fourth 2026-10-20, the fifth 2026-11-16).
+  **+92 348 5158069 removed from all ads from 2026-12-22** (user). Use `common.PHONES` (5 numbers).
+- ~~Email: hr@rslinksconsultants.com~~ **No email on ads from 2026-12-22** (user: "Remove emails also").

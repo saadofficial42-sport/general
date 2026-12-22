@@ -45,3 +45,4 @@ client_recafco_logo.jpg — client (RECAFCO, Kuwait) letterhead logo sent by use
 bh_gardener_ref.jpg, bh_garden_ref.jpg, bh_wtc_ref.jpg — cropped (2x) from the Bahrain professional gardener reference ad the user asked to convert, 2026-12-01
 sa_landscape_worker_ref.jpg, sa_riyadh_ref.jpg — cropped (2x) from the Saudi mali-cum-garden-cleaner reference ad (Gilgit Baltistan OEP) the user asked to convert, 2026-12-18
 uz_welder_mason_ref.jpg, uz_construction_site_ref.jpg, uz_samarkand_strip_ref.jpg — cropped from the Uzbekistan construction reference ad (partner Mahinder) the user asked to convert, 2026-12-20
+sa_riyadh_workers_ref.jpg — Riyadh skyline + construction workers, cropped (3x) from the Saudi general labour 900 SAR reference ad (Shoukat bhai) the user asked to convert, 2026-12-22
