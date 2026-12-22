@@ -1,12 +1,12 @@
 """Saudi Arabia — Delivery Drivers, Urdu (2026-12-22). User facts: salary 1800–2000 SAR; accommodation, transport and
 SIM by company; medical (from Pakistan) and NAVTTC by the candidate. No RS Links name/logo (user rule).
 Car drivers (user 2026-12-22); taxi-driver-at-wheel photo used until a delivery-car photo is supplied.
-Design: "night rush" — deep indigo city-night page with neon-lime speed streaks and Riyadh skyline glow, big rider photo
+Design: "night rush" — deep dark petrol-blue city-night (user: no purple) page with neon-lime speed streaks and Riyadh skyline glow, big rider photo
 in a slanted frame, lime italic title, giant salary range on a lime slab, glowing benefit chips, candidate-cost note,
 indigo footer."""
 from common import PHONES, PHOTOS, flag, font_css, icon, render, whatsapp_icon
 
-IND, IND2, LIME, LIME2, CYAN, INK = "#1A1446", "#0B0826", "#B8F23A", "#E2FF8A", "#34D6E8", "#0B0826"
+IND, IND2, LIME, LIME2, CYAN, INK = "#0F2236", "#07131F", "#B8F23A", "#E2FF8A", "#34D6E8", "#0B0826"
 EMAIL = "hr@rslinksconsultants.com"
 N = lambda v: f"<span class='num'>{v}</span>"
 T = lambda s, px, c, extra="", lh=1.8: f"<div class='t' style='font-size:{px}px;color:{c};line-height:{lh};{extra}'>{s}</div>"
@@ -21,12 +21,12 @@ def streaks():
 def build():
     P = lambda f: (PHOTOS / f).as_uri()
     ben = [("home", "رہائش"), ("bus", "ٹرانسپورٹ"), ("chat", "سم کارڈ")]
-    bl = "".join(f"<div style='flex:1;border-radius:20px;height:200px;background:linear-gradient(160deg,#2A2270,{IND});border:2px solid {LIME}88;box-shadow:0 0 24px #B8F23A33;display:flex;flex-direction:column;align-items:center;justify-content:center'>"
+    bl = "".join(f"<div style='flex:1;border-radius:20px;height:200px;background:linear-gradient(160deg,#18384F,{IND});border:2px solid {LIME}88;box-shadow:0 0 24px #B8F23A33;display:flex;flex-direction:column;align-items:center;justify-content:center'>"
                  f"<span style='width:62px;height:62px;border-radius:50%;background:{LIME};display:flex;align-items:center;justify-content:center'>{icon(ic, 32, INK, 2.3)}</span>"
-                 f"<div style='height:56px;display:flex;align-items:center;margin-top:6px;overflow:visible'>{T(t, 34, '#fff', 'font-weight:700', 1.3)}</div><div style='height:34px;display:flex;align-items:center;margin-top:10px'>{T('کمپنی کی طرف سے', 22, '#C9C4F0', 'font-weight:700', 1.4)}</div></div>" for ic, t in ben)
+                 f"<div style='height:56px;display:flex;align-items:center;margin-top:6px;overflow:visible'>{T(t, 34, '#fff', 'font-weight:700', 1.3)}</div><div style='height:34px;display:flex;align-items:center;margin-top:10px'>{T('کمپنی کی طرف سے', 22, '#BFD6E2', 'font-weight:700', 1.4)}</div></div>" for ic, t in ben)
     nums = "".join(f"<div style='display:flex;align-items:center;gap:8px'>{whatsapp_icon(30)}<span style='font:400 28px Anton;color:#fff;letter-spacing:.5px'>{n}</span></div>" for n in PHONES)
     body = f"""<div dir='rtl'>
-<div class='abs' style='inset:0;background:radial-gradient(circle at 80% 20%,#3B2E9E 0%,{IND} 45%,{IND2} 100%)'></div>
+<div class='abs' style='inset:0;background:radial-gradient(circle at 80% 20%,#1E4A63 0%,{IND} 45%,{IND2} 100%)'></div>
 {streaks()}
 <div class='abs' style='top:0;left:0;width:1080px;height:1350px;background:repeating-linear-gradient(115deg,#ffffff05 0 40px,transparent 40px 80px)'></div>
 <div class='abs' style='top:30px;right:30px;filter:drop-shadow(0 6px 10px #0008)'>{flag('saudi', 110, True, 'sadel')}</div>
